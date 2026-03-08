@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleStore - Fashion E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1>StyleStore</h1>
+            <div class="nav-links">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="tshirt">T-Shirts</button>
+                <button class="category-btn" data-category="jeans">Jeans</button>
+            </div>
+            <div class="nav-icons">
+                <button id="searchBtn">🔍</button>
+                <button id="wishlistBtn">❤️</button>
+                <button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+            </div>
+            <button id="menuBtn" class="menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="tshirt">T-Shirts</button>
+        <button class="category-btn" data-category="jeans">Jeans</button>
+    </div>
+
+    <main>
+        <div class="products-grid" id="productsGrid"></div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
