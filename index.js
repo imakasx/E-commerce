@@ -3,7 +3,7 @@ const products = [
         id: 1,
         name: "Classic White T-Shirt",
         price: 300,
-        image: "https://images.pexels.com/photos/4066293/pexels-photo-4066293.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+        image: "https://images.pexels.com/photos/8217461/pexels-photo-8217461.jpeg",
         category: "tshirt"
     },
     {
@@ -17,7 +17,7 @@ const products = [
         id: 3,
         name: "Black Graphic T-Shirt",
         price: 250,
-        image: "https://images.pexels.com/photos/428338/pexels-photo-428338.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2",
+        image: "https://images.pexels.com/photos/37066864/pexels-photo-37066864.jpeg",
         category: "tshirt"
     },
     {
@@ -49,7 +49,8 @@ categoryButtons.forEach(button => {
         categoryButtons.forEach(btn => btn.classList.remove('active'));
         document.querySelectorAll(`[data-category="${activeCategory}"]`)
             .forEach(btn => btn.classList.add('active'));
-        renderProduList.remove('active');
+        // renderProduList.remove('active');
+        renderProducts();
     });
 });
 
